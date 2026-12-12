@@ -1,0 +1,5 @@
+step,rows,studies,membranes,pfas,censored
+Raw table,2517,62,118,37,307.0
+Rejection >= 0.5,2450,62,116,37,307.0
+NF and RO only,2424,61,112,37,307.0
+Reported by Tomsovic et al. (2026),2353,60,111,44,

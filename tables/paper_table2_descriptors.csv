@@ -1,0 +1,14 @@
+descriptor,description,missing_pct
+pwp_lmh_bar,Pure water permeance (L m-2 h-1 bar-1),0.0
+o_n_ratio,Surface O:N ratio of the membrane,26.9
+ph,Feed pH,14.0
+volume_a3,PFAS van der Waals volume (A3),0.0
+dipole_debye,PFAS dipole moment (D),0.0
+pka,PFAS acid dissociation constant,0.0
+temp_c,Operating temperature (C),17.6
+flux_lmh,Permeate flux (L m-2 h-1),61.6
+log_feed_conc_ug_l,log10 PFAS feed concentration (ug/L),0.3
+mono_cation_mm,Monovalent cations (mM),3.5
+di_cation_mm,Divalent cations (mM),2.9
+tri_cation_mm,Trivalent cations (mM),2.9
+doc_mg_l,Dissolved organic carbon (mg/L),1.5

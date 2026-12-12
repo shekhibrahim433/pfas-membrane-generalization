@@ -1,0 +1,11 @@
+{
+  "aft_loss_distribution": "normal",
+  "aft_loss_distribution_scale": 0.20632076711562972,
+  "learning_rate": 0.02639958782609638,
+  "max_depth": 8,
+  "subsample": 0.6406355028837105,
+  "colsample_bytree": 0.8233632088129003,
+  "min_child_weight": 1,
+  "lambda": 0.011538536398060684,
+  "n_rounds": 600
+}

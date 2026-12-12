@@ -1,0 +1,45 @@
+,,,rmse_pct,rmse_pct,mae_pct,mae_pct,r2_pct,r2_pct
+,,,mean,std,mean,std,mean,std
+model,method,k,,,,,,
+XGBoost,No calibration,0,9.768,0.102,6.568,0.063,0.036,0.012
+XGBoost,Offset,1,10.35,1.227,6.706,0.805,-0.098,0.268
+XGBoost,Offset,2,8.754,0.623,5.813,0.432,0.221,0.12
+XGBoost,Offset,3,8.451,0.581,5.633,0.401,0.274,0.108
+XGBoost,Offset,5,7.981,0.21,5.296,0.193,0.355,0.038
+XGBoost,Offset,10,7.699,0.166,5.105,0.137,0.401,0.026
+XGBoost,Offset (logit),1,12.398,1.412,7.553,0.764,-0.575,0.376
+XGBoost,Offset (logit),2,10.147,1.025,6.262,0.53,-0.052,0.228
+XGBoost,Offset (logit),3,9.804,0.963,6.078,0.484,0.019,0.203
+XGBoost,Offset (logit),5,9.171,0.502,5.674,0.253,0.147,0.098
+XGBoost,Offset (logit),10,8.865,0.335,5.433,0.17,0.204,0.063
+XGBoost,Shrunk offset,1,8.818,0.413,5.832,0.271,0.212,0.075
+XGBoost,Shrunk offset,2,8.391,0.261,5.546,0.18,0.287,0.047
+XGBoost,Shrunk offset,3,8.183,0.337,5.397,0.201,0.322,0.058
+XGBoost,Shrunk offset,5,7.897,0.175,5.192,0.113,0.369,0.029
+XGBoost,Shrunk offset,10,7.677,0.165,5.06,0.1,0.404,0.025
+XGBoost,Study mean,1,11.614,1.359,7.646,0.999,-0.382,0.338
+XGBoost,Study mean,2,9.948,0.659,6.708,0.503,-0.005,0.137
+XGBoost,Study mean,3,9.642,0.75,6.499,0.468,0.055,0.156
+XGBoost,Study mean,5,9.061,0.308,6.1,0.22,0.169,0.058
+XGBoost,Study mean,10,8.659,0.225,5.837,0.168,0.242,0.041
+XGBoost AFT,No calibration,0,10.619,0.099,7.814,0.071,-0.14,0.021
+XGBoost AFT,Offset,1,10.745,1.16,7.248,0.814,-0.181,0.267
+XGBoost AFT,Offset,2,9.349,0.666,6.394,0.434,0.112,0.136
+XGBoost AFT,Offset,3,9.032,0.52,6.156,0.345,0.172,0.101
+XGBoost AFT,Offset,5,8.61,0.175,5.858,0.159,0.25,0.039
+XGBoost AFT,Offset,10,8.334,0.179,5.65,0.105,0.298,0.029
+XGBoost AFT,Offset (logit),1,14.357,2.29,8.626,1.125,-1.138,0.731
+XGBoost AFT,Offset (logit),2,12.328,1.722,7.355,0.757,-0.565,0.455
+XGBoost AFT,Offset (logit),3,11.743,1.139,7.041,0.497,-0.406,0.273
+XGBoost AFT,Offset (logit),5,11.395,1.512,6.731,0.613,-0.336,0.365
+XGBoost AFT,Offset (logit),10,10.6,0.788,6.279,0.323,-0.142,0.178
+XGBoost AFT,Shrunk offset,1,9.581,0.437,6.704,0.325,0.07,0.088
+XGBoost AFT,Shrunk offset,2,9.102,0.362,6.316,0.283,0.161,0.071
+XGBoost AFT,Shrunk offset,3,8.877,0.334,6.109,0.21,0.202,0.064
+XGBoost AFT,Shrunk offset,5,8.573,0.148,5.869,0.128,0.257,0.031
+XGBoost AFT,Shrunk offset,10,8.343,0.178,5.677,0.108,0.296,0.029
+XGBoost AFT,Study mean,1,11.614,1.359,7.646,0.999,-0.382,0.338
+XGBoost AFT,Study mean,2,9.948,0.659,6.708,0.503,-0.005,0.137
+XGBoost AFT,Study mean,3,9.642,0.75,6.499,0.468,0.055,0.156
+XGBoost AFT,Study mean,5,9.061,0.308,6.1,0.22,0.169,0.058
+XGBoost AFT,Study mean,10,8.659,0.225,5.837,0.168,0.242,0.041

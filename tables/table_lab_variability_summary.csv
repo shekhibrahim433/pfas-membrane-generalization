@@ -1,0 +1,8 @@
+metric,value
+membrane-PFAS pairs in two or more studies,23.0
+rows covered,258.0
+median between-study SD (%),2.4522463171549544
+median within-study SD (%),1.4258823105600984
+largest between-study range (%),18.450000000000003
+cross-study lookup RMSE (%),6.72280886124844
+cross-study lookup MAE (%),4.948450457583885
